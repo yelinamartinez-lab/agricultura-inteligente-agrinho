@@ -1,1 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Tecnologia no Campo</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+section{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+input{
+padding:10px;
+width:100%;
+max-width:300px;
+}
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Tecnologia no Campo</h1>
+<p>Agricultura Inteligente e Sustentável</p>
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>Sobre o Projeto</h2>
+
+<p>
+A tecnologia está transformando o campo através do uso de drones,
+sensores, máquinas modernas e sistemas inteligentes.
+Essas ferramentas ajudam os produtores a aumentar a produtividade,
+economizar recursos e preservar o meio ambiente.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Benefícios da Tecnologia no Campo</h2>
+
+<ul>
+<li>Maior produtividade agrícola.</li>
+<li>Economia de água e energia.</li>
+<li>Redução de desperdícios.</li>
+<li>Preservação ambiental.</li>
+<li>Melhor qualidade dos alimentos.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Calculadora de Produção</h2>
+
+<p>Digite a quantidade de hectares:</p>
+
+<input type="number" id="hectares">
+
+<br><br>
+
+<button onclick="calcular()">
+Calcular
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</section>
+
+<footer>
+Projeto Agrinho 2026 - Tecnologia no Campo
+</footer>
+
+<script>
+
+function calcular(){
+
+let hectares =
+document.getElementById("hectares").value;
+
+let producao = hectares * 5;
+
+document.getElementById("resultado").innerHTML =
+"Produção estimada: " + producao + " toneladas.";
+
+}
+
+</script>
+
+</body>
+</html>
